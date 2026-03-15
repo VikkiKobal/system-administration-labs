@@ -1,0 +1,14 @@
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/bin/Debug/net10.0/console_process_0.2
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/bin/Debug/net10.0/console_process_0.2.deps.json
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/bin/Debug/net10.0/console_process_0.2.runtimeconfig.json
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/bin/Debug/net10.0/console_process_0.2.dll
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/bin/Debug/net10.0/console_process_0.2.pdb
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/obj/Debug/net10.0/console_process_0.2.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/obj/Debug/net10.0/console_process_0.2.AssemblyInfoInputs.cache
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/obj/Debug/net10.0/console_process_0.2.AssemblyInfo.cs
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/obj/Debug/net10.0/console_process_0.2.csproj.CoreCompileInputs.cache
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/obj/Debug/net10.0/console_process_0.2.dll
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/obj/Debug/net10.0/refint/console_process_0.2.dll
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/obj/Debug/net10.0/console_process_0.2.pdb
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/obj/Debug/net10.0/console_process_0.2.genruntimeconfig.cache
+/Users/vika_kobal/Університет/Системне адміністрування/console_process_0.2/obj/Debug/net10.0/ref/console_process_0.2.dll

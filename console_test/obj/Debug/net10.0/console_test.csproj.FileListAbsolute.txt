@@ -1,0 +1,4 @@
+/Users/vika_kobal/Університет/Системне адміністрування/console_test/obj/Debug/net10.0/console_test.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vika_kobal/Університет/Системне адміністрування/console_test/obj/Debug/net10.0/console_test.AssemblyInfoInputs.cache
+/Users/vika_kobal/Університет/Системне адміністрування/console_test/obj/Debug/net10.0/console_test.AssemblyInfo.cs
+/Users/vika_kobal/Університет/Системне адміністрування/console_test/obj/Debug/net10.0/console_test.csproj.CoreCompileInputs.cache

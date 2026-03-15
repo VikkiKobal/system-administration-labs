@@ -1,0 +1,14 @@
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\bin\Debug\net10.0\ParentApp.exe
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\bin\Debug\net10.0\ParentApp.deps.json
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\bin\Debug\net10.0\ParentApp.runtimeconfig.json
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\bin\Debug\net10.0\ParentApp.dll
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\bin\Debug\net10.0\ParentApp.pdb
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\obj\Debug\net10.0\ParentApp.GeneratedMSBuildEditorConfig.editorconfig
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\obj\Debug\net10.0\ParentApp.AssemblyInfoInputs.cache
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\obj\Debug\net10.0\ParentApp.AssemblyInfo.cs
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\obj\Debug\net10.0\ParentApp.csproj.CoreCompileInputs.cache
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\obj\Debug\net10.0\ParentApp.dll
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\obj\Debug\net10.0\refint\ParentApp.dll
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\obj\Debug\net10.0\ParentApp.pdb
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\obj\Debug\net10.0\ParentApp.genruntimeconfig.cache
+H:\mydir\MSVS2026\CODE\ProcessWin00\ParentApp\obj\Debug\net10.0\ref\ParentApp.dll
